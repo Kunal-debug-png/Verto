@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from service.product_service import (
     create_item, get_item, get_all_items, update_item, delete_item, 
